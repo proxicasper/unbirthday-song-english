@@ -1,0 +1,29 @@
+# Game files and extracted Japanese script: copyrighted, never publish
+game/
+data/translation_input.tsv
+data/occurrences.json
+data/sn_script_japanese.tsv
+data/needs_translation.tsv
+data/ui_strings.tsv
+reports/polish_changes.tsv
+reports/polish_review.tsv
+reports/review.tsv
+# Built game files (share sn_english.xdelta through GitHub Releases instead)
+builds/
+*.bin
+release/*.xdelta
+release/*.txt
+# Local stuff
+venv/
+__pycache__/
+archive/
+.vscode/
+*.bak
+# Personal notes and generated output (kept locally, not published)
+handoff.md
+docs/
+reports/
+research/test_edits/
+data/junk_ids.txt
+translations/translations_additions.tsv
+translations/translations_editor_version.tsv

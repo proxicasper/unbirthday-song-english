@@ -1,0 +1,103 @@
+id	english
+U000	The save data is corrupted.
+U001	Failed to load the save data.
+U002	Endings Reached
+U003	Scene Titles Seen
+U004	Album
+U005	Music
+U006	Messages Read
+U007	Choices Seen
+U052	Countdown: Release Day
+U053	Countdown ~another record~ Release Day
+U054	Countdown: 1 Day
+U055	Countdown ~another record~ 1 Day Left
+U056	Countdown: 2 Days
+U057	Countdown ~another record~ 2 Days Left
+U058	Countdown: 3 Days
+U059	Countdown ~another record~ 3 Days Left
+U060	Countdown: 4 Days
+U061	Countdown ~another record~ 4 Days Left
+U062	Countdown: 5 Days
+U063	Countdown ~another record~ 5 Days Left
+U064	Countdown: 6 Days
+U065	Countdown ~another record~ 6 Days Left
+U066	Countdown: 7 Days
+U067	Countdown ~another record~ 7 Days Left
+U069	Changes the transparency of the message window.%N%NThe closer to "Clear", the more see-through the window.%N%NThe closer to "Dark", the less see-through the window.
+U070	Changes how fast messages are displayed.%N%NThe closer to "MIN", the slower the text appears.%N%NThe closer to "MAX", the faster the text appears.%NAt maximum, the whole message appears at once instead of one character at a time. However, for voiced messages with Voice Sync "ON", voice sync takes priority.
+U071	Syncs the display of voiced messages with the voice.%N%N"ON": text appears in step with the voice.%N%N"OFF": text appears at the Message Speed setting.
+U072	Changes the text color of choices you have picked before.%N%N"ON": choices you have already picked are shown in red.%N%N"OFF": the text color does not change.
+U073	Sets which buttons advance messages.%N%N"○ Button": only the ○ button advances messages.%N%N"○ Button / D-Pad": the D-pad and left stick also advance messages.
+U074	Sets how fast messages advance in Auto Mode.%N%NThe closer to "MIN", the longer the wait before the next message.%N%NThe closer to "MAX", the shorter the wait before the next message.
+U075	Sets how skipping works when the R button is held.%N%N"Read Only": skips messages you have already seen and stops at new ones.%N"All": skips all messages, seen or not.
+U076	Sets how skipping works in Skip Mode (START button).%N%N"Read Only": skips messages you have already seen and stops at new ones.%N"All": skips all messages, seen or not.
+U077	Sets whether the scene title is shown when the scene changes.%N%N"ON": the scene title is shown at each scene change.%N%N"OFF": scene titles are not shown.
+U078	Sets whether the controller vibrates.%N%N"ON": the controller vibrates when the screen shakes.%N%N"OFF": the controller does not vibrate.
+U079	Sets the BGM volume.%N%NThe closer to "MIN", the quieter it plays.%N%NThe closer to "MAX", the louder it plays.
+U080	Sets the sound effect volume.%N%NThe closer to "MIN", the quieter they play.%N%NThe closer to "MAX", the louder they play.
+U081	Sets the volume of the button sounds.%N%NThe closer to "MIN", the quieter they play.%N%NThe closer to "MAX", the louder they play.
+U082	Sets the voice volume.%N%NThe closer to "MIN", the quieter it plays.%N%NThe closer to "MAX", the louder it plays.
+U083	Sets the display area on a TV screen.%N%NThe closer to "MIN", the smaller the display area.%N%NThe closer to "MAX", the larger the display area.
+U084	Sets the touch screen functions.%N%N"ON": tap the screen to advance messages, and swipe to scroll the Backlog.%N%N"OFF": the touch screen does nothing during the game.
+U085	Sets whether hints are shown for choices.%N%N"ON": an icon hinting at the result of each choice is shown.%N%N"OFF": only the choices are shown, without icons.
+U086	Turns each character's voice on or off.%N%N"ON": the voice is played.%N%N"OFF": the voice is not played.%N%NUse the □ button to switch ON/OFF.%N%NVoices of several characters at once and of other characters%Nare assigned to "Aira".
+U087	Sets the theme shown in the game background.%N%NUse the □ button to switch.
+U088	Sets whether Auto Mode stops when choices appear.%N%N"ON": Auto Mode stops when choices appear.%N%N"OFF": Auto Mode continues when choices appear.
+U089	Sets whether Skip Mode stops when choices appear.%N%N"ON": Skip Mode stops when choices appear.%N%N"OFF": Skip Mode continues when choices appear.
+U090	Sets whether screen transitions fade.%N%N"ON": screen transitions fade.%N%N"OFF": the screen switches instantly without a fade.
+U091	Sets whether voices are panned left/right by where the character stands.%N%N"ON": voices are panned left/right (not during event CGs).%N%N"OFF": voices are not panned.
+U092	Episode 01: A Sudden Death Notice
+U093	Episode 02: New Shinigami
+U094	Episode 03: 1 Month Left ~Crush~
+U095	Episode 04: Practice Not to Flutter
+U096	Episode 05: 3 Weeks Left ~Get Closer~
+U097	Episode 06: 2 Weeks Left ~Confession~
+U098	Beginning of the End
+U099	One-sided
+U100	Peaceful Days
+U101	Love
+U102	Bad End 01: Despair
+U103	Bad End 02: Fate
+U104	Ending 01: Forever
+U105	Ending 02: Reunion
+U106	Zen's Lover After Story: Within Days of Light
+U107	Rikka's Lover After Story: Meet, Go Round, Meet Again
+U108	Shizuru's Lover After Story: memento mori
+U109	Sora's Lover After Story:Graduation
+U110	Not enough free space on the storage media.
+U111	Saving requires at least %s of free space.
+U112	Start the game?
+U113	No Memory Stick is inserted.
+U114	The save data is corrupted and could not be loaded.
+U115	Start the game with new save data?
+U116	Saving in the game will overwrite your previous save data.
+U117	Check again?
+U118	The save data may be corrupted.
+U120	There is no save data.
+U121	Saving now will overwrite the corrupted data.
+U122	Is that OK?
+U123	Save the system data?
+U124	The process was interrupted.
+U125	Load the system data?
+U126	The system data has been loaded.
+U127	You cannot save because you are not signed in.
+U128	Please sign in to save.
+U129	You cannot load because you are not signed in.
+U130	Please sign in to load.
+U131	No storage device is selected, so
+U132	you cannot save. To save,
+U133	restart the game and select a storage device.
+U134	you cannot load. To load,
+U135	Overwrite the data?
+U136	Failed to save the data.
+U137	Please try saving again.
+U138	Loading the data.
+U139	If you have not saved, your current progress will be lost.
+U140	Yes
+U142	No
+U144	%04d/%02d/%02d %02d:%02d:%02d (Replay)
+U154	Time's up
+U155	Quick save the current state and restart
+U156	from the selected point. Is that OK?
+U157	Quit the game and return to the title screen?
+U158	Characters that cannot be shown are displayed as ■.
