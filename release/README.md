@@ -33,7 +33,7 @@ Always keep a backup copy of the original `sn.bin`.
 |---|---|---|
 | **Windows** | `%APPDATA%\Vita3K\Vita3K\ux0\app\PCSG00912\data\` | the `patch` folder next to `Vita3K.exe` |
 | **Linux** (AppImage or installed) | `~/.local/share/Vita3K/Vita3K/ux0/app/PCSG00912/data/` | `~/.local/share/Vita3K/patch/` |
-| **Mac** | `~/Library/Application Support/Vita3K/Vita3K/ux0/app/PCSG00912/data/` | `~/Library/Application Support/Vita3K/patch/` |
+| **Mac** | `~/Library/Application Support/Vita3K/Vita3K/fs/ux0/app/PCSG00912/data/` | `~/Library/Application Support/Vita3K/patch/` |
 | **Android** | `Android/data/org.vita3k.emulator/files/vita/ux0/app/PCSG00912/data/` | `Android/data/org.vita3k.emulator/files/patch/` |
 
 If the game folder is not there: in Vita3K (desktop) use **File > Open Pref Path**; it opens the folder that contains `ux0`.
@@ -77,8 +77,8 @@ Start the game and choose **NEW GAME**. Saves made before patching will not work
 To uninstall, put your backup `sn.bin` back and delete `PCSG00912_ui_english.txt` from the `patch` folder.
 
 ### Tested on
-- Windows Vita3K: tested. Linux Vita3K (AppImage): folder paths confirmed.
-- Mac and Android: the folder paths above are the usual Vita3K locations but were not tested by the translator.
+- Windows Vita3K: tested. Linux Vita3K (AppImage): tested. Mac Vita3K: folder paths confirmed.
+- Android: the folder paths above are the usual Vita3K locations but were not tested by the translator.
   If yours differ, please open an issue so the instructions can be fixed.
 
 ## Notes
