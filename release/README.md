@@ -58,11 +58,15 @@ If a `patch` folder does not exist, create it.
   ```
   sudo apt install xdelta3
   cd ~/.local/share/Vita3K/Vita3K/ux0/app/PCSG00912/data
-  cp sn.bin sn.bin.backup
+  cp -n sn.bin sn.bin.backup
   xdelta3 -d -s sn.bin ~/Downloads/sn_english.xdelta sn_new.bin && mv sn_new.bin sn.bin
   ```
 
 Check (optional): the patched `sn.bin` has MD5 `1daec7aa53fdb7327396c01732e70d64`.
+
+**Error "checksum mismatch" / "source file is incorrect"?** Your `sn.bin` is not the original: check its MD5.
+If it is `1daec7aa53fdb7327396c01732e70d64`, the patch is **already applied** and you are done.
+Otherwise it is a different game version (see Requirements). Never patch the same file twice.
 
 ### Step 3: menu text (optional)
 Copy `PCSG00912_ui_english.txt` into the Vita3K `patch` folder from step 1. Do not rename it.
