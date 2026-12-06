@@ -4,7 +4,7 @@
     python3 tools/build_patch.py game/sn_installed.bin builds/sn_patched.bin [--width 50]
 
 Reads : translation_input.tsv, occurrences.json, translations.tsv (DeepL draft), polished.tsv (optional, wins over it),
-        my_edits.tsv (optional: your own fixes, id<TAB>english; wins over everything), unlzss/lzss_compress/repack
+        my_edits.tsv (optional: shortened lines that did not fit in 4 rows, id<TAB>english; replaces polished.tsv), unlzss/lzss_compress/repack
 Writes: the patched sn.bin (copy it over ux0/app/PCSG00912/data/sn.bin - KEEP A BACKUP),
         reports/patch_report.tsv, and reports/subfile_build_status.tsv
 

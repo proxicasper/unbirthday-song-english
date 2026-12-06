@@ -5,7 +5,8 @@ Help polishing the English is very welcome. The script started as a machine tran
 ## Where the text is
 - `translations/polished.tsv`: the main English text. **Edit this file.**
 - `translations/translations.tsv`: the original machine-translation draft (used only for lines missing from `polished.tsv`).
-- `translations/my_edits.tsv`: final overrides; wins over everything.
+- `translations/my_edits.tsv`: shortened versions of 9 lines that were too long to fit in the text box (4 rows).
+  These replace the same IDs in `polished.tsv`, so to change one of those 9 lines, edit it here.
 - `translations/ui_translations.tsv`: menu/system text (English must stay short enough to fit; the build tells you).
 - `data/names_glossary.tsv`: character name spellings (4th column = shorter form for the name box, max 18 characters).
 
