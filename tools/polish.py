@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """Polish the DeepL draft with an LLM through OpenRouter, cross-checking EVERY line against the original Japanese.
 
+Only used for the first polishing pass. Its output was merged into translations/english.tsv, which is the
+file the build reads: edit that file, not this tool's output.
+
 For each line the model sees: speaker, the ORIGINAL Japanese (source of truth), and the DeepL draft.
 After the model answers, this script CHECKS the result against your rules in code (not just in the prompt),
 re-asks the model about lines that break a rule, and logs anything still wrong for you to review.

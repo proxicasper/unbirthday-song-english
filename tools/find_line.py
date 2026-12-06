@@ -5,11 +5,11 @@
     python find_line.py --file seen.txt                           check many lines (one pasted line per row of seen.txt)
     python find_line.py --table                                   write review_table.tsv: scene, id, speaker, Japanese, English
 
-WHY IT IS NEEDED: translations.tsv only holds  id <tab> english , no Japanese, and Luna changes the text it shows you
+WHY IT IS NEEDED: english.tsv only holds  id <tab> english , no Japanese, and Luna changes the text it shows you
 (full-width letters/digits become normal ones: Ｏ３ＢＲ -> O3BR, ４ -> 4; '……' becomes '...'; line breaks vanish).
 A plain search for the text you copied from Luna therefore often fails even though the line is there. This tool
-normalises both sides first. English comes from polished.tsv when a line is polished, else from translations.tsv.
-Reads: translation_input.tsv, occurrences.json, translations.tsv, polished.tsv (optional).
+normalises both sides first. English comes from translations/english.tsv.
+Reads: translation_input.tsv, occurrences.json, english.tsv.
 """
 from paths import path_of
 import argparse, csv, json, os, re, sys, unicodedata
@@ -29,9 +29,7 @@ def rd(p):
 def load():
     inp = [(r[0], r[1], r[2]) for r in rd(path_of("translation_input.tsv"))[1:] if len(r) >= 3]
     occ = json.load(open(path_of("occurrences.json"), encoding="utf-8")) if os.path.exists(path_of("occurrences.json")) else {}
-    en = {r[0]: r[1] for r in rd(path_of("translations.tsv")) if len(r) >= 2} if os.path.exists(path_of("translations.tsv")) else {}
-    if os.path.exists(path_of("polished.tsv")):
-        en.update({r[0]: r[1] for r in rd(path_of("polished.tsv")) if len(r) >= 2})
+    en = {r[0]: r[1] for r in rd(path_of("english.tsv")) if len(r) >= 2} if os.path.exists(path_of("english.tsv")) else {}
     rows = []
     for i, sp, jp in inp:
         at = occ.get(i, {}).get("at", [[None, 0]])[0]

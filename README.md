@@ -29,5 +29,5 @@ Tested only in Vita3K (no crashes in testing). Not tested on a real PS Vita.
 ## For developers
 This repository holds the tools and English text, not the game's files.
 - `tools/`: script extraction, LZSS (de)compression, bytecode-aware repacker (`build_patch.py`), menu patch builder (`build_ui_patch.py`)
-- `translations/`: English text (`translations.tsv`, `polished.tsv` override in that order; `my_edits.tsv` holds shortened versions of lines too long for the text box), `ui_translations.tsv`
+- `translations/`: `english.tsv` (the story script: every line's English) and `ui_translations.tsv` (menu/system text, built into a separate patch)
 - `data/names_glossary.tsv`: name spellings; `tests/`: `python3 -m unittest discover -s tests`

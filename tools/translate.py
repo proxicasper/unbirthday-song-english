@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """Batch-translate translation_input.tsv (id, speaker, japanese) with the DeepL API.
 
+Only used to make the first machine draft. That draft has since been edited and merged into
+translations/english.tsv, which is the file the build reads: edit that file, not this tool's output.
+
 Setup:
     python3 -m venv venv && source venv/bin/activate
     pip install -U deepl

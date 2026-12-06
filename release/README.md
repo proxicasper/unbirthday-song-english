@@ -62,10 +62,10 @@ If a `patch` folder does not exist, create it.
   xdelta3 -d -s sn.bin ~/Downloads/sn_english.xdelta sn_new.bin && mv sn_new.bin sn.bin
   ```
 
-Check (optional): the patched `sn.bin` has MD5 `238d384f063e79a140d376309c0e9bcb`.
+Check (optional): the patched `sn.bin` has MD5 `5b7fc4a1e10cc1b2feed5d3a29478754`.
 
 **Error "checksum mismatch" / "source file is incorrect"?** Your `sn.bin` is not the original: check its MD5.
-If it is `238d384f063e79a140d376309c0e9bcb`, the patch is **already applied** and you are done.
+If it is `5b7fc4a1e10cc1b2feed5d3a29478754`, the patch is **already applied** and you are done.
 Otherwise it is a different game version (see Requirements). Never patch the same file twice.
 
 ### Step 3: menu text (optional)

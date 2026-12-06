@@ -18,7 +18,7 @@ FOLDERS = {
         "sn_script_japanese.tsv", "needs_translation.tsv", "ui_strings.tsv",
     ],
     "translations": [
-        "translations.tsv", "polished.tsv", "my_edits.tsv",
+        "english.tsv", "translations.tsv", "polished.tsv",
         "translations_additions.tsv", "translations_editor_version.tsv", "ui_translations.tsv",
     ],
     "game": ["sn_installed.bin", "sn_decompressed.bin"],

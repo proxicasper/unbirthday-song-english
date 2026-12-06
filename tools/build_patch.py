@@ -3,8 +3,8 @@
 
     python3 tools/build_patch.py game/sn_installed.bin builds/sn_patched.bin [--width 50]
 
-Reads : translation_input.tsv, occurrences.json, translations.tsv (DeepL draft), polished.tsv (optional, wins over it),
-        my_edits.tsv (optional: shortened lines that did not fit in 4 rows, id<TAB>english; replaces polished.tsv), unlzss/lzss_compress/repack
+Reads : translation_input.tsv, occurrences.json, translations/english.tsv (id<TAB>english, the final English of every line),
+        unlzss/lzss_compress/repack
 Writes: the patched sn.bin (copy it over ux0/app/PCSG00912/data/sn.bin - KEEP A BACKUP),
         reports/patch_report.tsv, and reports/subfile_build_status.tsv
 
@@ -139,11 +139,7 @@ def main(src, dst, width, subfiles=None, extra_edits=None):
     lengths = load_L()
     selected_files = set(subfiles) if subfiles is not None else None
     occ = json.load(open(path_of("occurrences.json"), encoding="utf-8"))
-    en = {r[0]: r[1] for r in rd(path_of("translations.tsv")) if len(r) >= 2}
-    if os.path.exists(path_of("polished.tsv")):
-        en.update({r[0]: r[1] for r in rd(path_of("polished.tsv")) if len(r) >= 2})
-    if os.path.exists(path_of("my_edits.tsv")):       # YOUR hand edits win over everything: one line per row, id <TAB> english
-        en.update({r[0]: r[1] for r in rd(path_of("my_edits.tsv")) if len(r) >= 2})
+    en = {r[0]: r[1] for r in rd(path_of("english.tsv")) if len(r) >= 2}
     if extra_edits:                           # test overrides (e.g. rulers); never stored with the translations
         en.update({r[0]: r[1] for r in rd(extra_edits) if len(r) >= 2})
     patches_by_file, report_rows, skipped = {}, {}, {
